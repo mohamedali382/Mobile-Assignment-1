@@ -1,4 +1,5 @@
-package com.example.mobile_assignment1import androidx.room.Entity
+package com.example.mobile_assignment1
+import androidx.room.Entity
 import androidx.room.PrimaryKey
 
 @Entity

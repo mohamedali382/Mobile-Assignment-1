@@ -1,4 +1,5 @@
-package com.example.mobile_assignment1import androidx.room.Room
+package com.example.mobile_assignment1
+import androidx.room.Room
 import androidx.room.RoomDatabase
 import android.content.Context
 import androidx.room.Database
